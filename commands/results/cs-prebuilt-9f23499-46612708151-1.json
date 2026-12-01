@@ -1,0 +1,5 @@
+{
+  "id": "cs-prebuilt-9f23499-46612708151-1",
+  "cmd": "sudo /opt/control-scout/bin/update prebuilt 9f23499904aa40315799b6a2ae7f13c07c9e7f4f 46612708151-1 b3f3a80b3b56e94af586de9337048cdb404cb3756abb679f910fdfc3e195ae87",
+  "output": "usage: update <40-hex commit sha>\n"
+}
