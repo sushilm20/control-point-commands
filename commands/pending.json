@@ -49,6 +49,11 @@
       "id": "cs-prebuilt-945ee8e-46778865084-1",
       "cmd": "sudo /opt/control-scout/bin/update prebuilt 945ee8ec58b55c975304ccabc720ad2a1a960994 46778865084-1 fe591981d8d442d1d2235b3642b1bf5dfec95fd67865ac9ddd2d8b7dafea24d2",
       "timeout": 60
+    },
+    {
+      "id": "cs-deploy-a843d53-46780323582-1",
+      "cmd": "sudo /opt/control-scout/bin/update a843d535d31ef182124f99b3a0e5e7f59f9961a2 --prebuilt 46780323582-1",
+      "timeout": 60
     }
   ]
 }
