@@ -1,0 +1,5 @@
+{
+  "id": "cs-prebuilt-ec7d102-46837592653-1",
+  "cmd": "sudo /opt/control-scout/bin/update prebuilt ec7d102f1e299ec8cf1e3275cb354e5f4730335a 46837592653-1 d1b0d35338d5e7578bdcbcb5ab3e9583a21ee0c68011f8ae690943eace2dde92",
+  "output": "prebuilt: noted d1b0d35338d5e7578bdcbcb5ab3e9583a21ee0c68011f8ae690943eace2dde92 for ec7d102 (run 46837592653-1)\n"
+}
