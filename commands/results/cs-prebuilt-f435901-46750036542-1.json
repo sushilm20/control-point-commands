@@ -1,0 +1,5 @@
+{
+  "id": "cs-prebuilt-f435901-46750036542-1",
+  "cmd": "sudo /opt/control-scout/bin/update prebuilt f435901ec9f5cba4b815f1ac54b053eaa1e0ce71 46750036542-1 ad519e9d62d695d4598d116377a6342f75473be9eb90ddca54b3c1c2084937d2",
+  "output": "prebuilt: noted ad519e9d62d695d4598d116377a6342f75473be9eb90ddca54b3c1c2084937d2 for f435901 (run 46750036542-1)\n"
+}
