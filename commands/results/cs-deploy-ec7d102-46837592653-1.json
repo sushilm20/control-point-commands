@@ -1,0 +1,5 @@
+{
+  "id": "cs-deploy-ec7d102-46837592653-1",
+  "cmd": "sudo /opt/control-scout/bin/update ec7d102f1e299ec8cf1e3275cb354e5f4730335a --prebuilt 46837592653-1",
+  "output": "queued deploy of ec7d102f1e299ec8cf1e3275cb354e5f4730335a (log: /var/log/control-scout-deploy.log)\n"
+}
