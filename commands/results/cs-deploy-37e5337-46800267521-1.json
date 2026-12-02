@@ -1,0 +1,5 @@
+{
+  "id": "cs-deploy-37e5337-46800267521-1",
+  "cmd": "sudo /opt/control-scout/bin/update 37e53371b8e18ca613397a39c8b0b3df1d13689a --prebuilt 46800267521-1",
+  "output": "queued deploy of 37e53371b8e18ca613397a39c8b0b3df1d13689a (log: /var/log/control-scout-deploy.log)\n"
+}
