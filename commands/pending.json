@@ -1,9 +1,1 @@
-{
-  "commands": [
-    {
-      "id": "cs-prebuilt-f4e4d04-47214291843-1",
-      "cmd": "sudo /opt/control-scout/bin/update prebuilt f4e4d04892d59a2ea042236e56b82e6f2d62a236 47214291843-1 17b9433dc5fd7ec2eb7928538f7057ff0f8c4246885931b77513745da16808f2",
-      "timeout": 60
-    }
-  ]
-}
+{"commands": []}
