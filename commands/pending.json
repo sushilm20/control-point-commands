@@ -4,6 +4,11 @@
       "id": "cs-deploy-ffbe499-47418738272-1",
       "cmd": "sudo /opt/control-scout/bin/update ffbe49914995a902fe3f2cf2d7d3d1275f3e69d1 --prebuilt 47418738272-1",
       "timeout": 60
+    },
+    {
+      "id": "cs-prebuilt-ffbe499-47418738272-1",
+      "cmd": "sudo /opt/control-scout/bin/update prebuilt ffbe49914995a902fe3f2cf2d7d3d1275f3e69d1 47418738272-1 failed",
+      "timeout": 60
     }
   ]
 }
