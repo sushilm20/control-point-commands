@@ -1,0 +1,5 @@
+{
+  "id": "cs-prebuilt-e290714-47277926774-1",
+  "cmd": "sudo /opt/control-scout/bin/update prebuilt e290714712151088d4f554b14e4ad85606fcb5a6 47277926774-1 ec4e030cf106e9bbddff0a2ff71373a91d1bc4a2c4d1a64fa5fe5f3cbf6ce588",
+  "output": "prebuilt: noted ec4e030cf106e9bbddff0a2ff71373a91d1bc4a2c4d1a64fa5fe5f3cbf6ce588 for e290714 (run 47277926774-1)\n"
+}
