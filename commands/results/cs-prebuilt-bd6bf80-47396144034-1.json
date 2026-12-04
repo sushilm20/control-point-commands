@@ -1,0 +1,5 @@
+{
+  "id": "cs-prebuilt-bd6bf80-47396144034-1",
+  "cmd": "sudo /opt/control-scout/bin/update prebuilt bd6bf803d072016e78f3cba0701d5a36d53460c3 47396144034-1 50daed77a0c3e244cd2f52ff01ace2d64ed01569e9cd7938af97d021c07f608f",
+  "output": "prebuilt: noted 50daed77a0c3e244cd2f52ff01ace2d64ed01569e9cd7938af97d021c07f608f for bd6bf80 (run 47396144034-1)\n"
+}
