@@ -4,6 +4,11 @@
       "id": "cs-deploy-39bdd68-47420582663-1",
       "cmd": "sudo /opt/control-scout/bin/update 39bdd688fac7bc58c56317208a2feb59584fedfe --prebuilt 47420582663-1",
       "timeout": 60
+    },
+    {
+      "id": "cs-prebuilt-39bdd68-47420582663-1",
+      "cmd": "sudo /opt/control-scout/bin/update prebuilt 39bdd688fac7bc58c56317208a2feb59584fedfe 47420582663-1 failed",
+      "timeout": 60
     }
   ]
 }
