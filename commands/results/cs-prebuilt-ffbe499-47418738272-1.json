@@ -1,0 +1,5 @@
+{
+  "id": "cs-prebuilt-ffbe499-47418738272-1",
+  "cmd": "sudo /opt/control-scout/bin/update prebuilt ffbe49914995a902fe3f2cf2d7d3d1275f3e69d1 47418738272-1 failed",
+  "output": "prebuilt: noted failed for ffbe499 (run 47418738272-1)\n"
+}
