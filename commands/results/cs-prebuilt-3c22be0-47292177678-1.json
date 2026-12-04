@@ -1,0 +1,5 @@
+{
+  "id": "cs-prebuilt-3c22be0-47292177678-1",
+  "cmd": "sudo /opt/control-scout/bin/update prebuilt 3c22be0f8a48cb25b80d55a9d38895d4582d7637 47292177678-1 0df015ed6fde985529f4b74e1bbfce3db3ed78011c7d24c6d55da1f7938d28d3",
+  "output": "prebuilt: noted 0df015ed6fde985529f4b74e1bbfce3db3ed78011c7d24c6d55da1f7938d28d3 for 3c22be0 (run 47292177678-1)\n"
+}
