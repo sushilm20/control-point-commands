@@ -1,0 +1,5 @@
+{
+  "id": "cs-prebuilt-8dc5d48-47298045258-1",
+  "cmd": "sudo /opt/control-scout/bin/update prebuilt 8dc5d489ce104f204c2a9a3578d29baa2a56991c 47298045258-1 82b942667cffdf7451d54ca008decbb88e63701d3ae8bff02b4c8cffad822c5c",
+  "output": "prebuilt: noted 82b942667cffdf7451d54ca008decbb88e63701d3ae8bff02b4c8cffad822c5c for 8dc5d48 (run 47298045258-1)\n"
+}
