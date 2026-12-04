@@ -1,0 +1,5 @@
+{
+  "id": "cs-prebuilt-edba84e-47413493427-1",
+  "cmd": "sudo /opt/control-scout/bin/update prebuilt edba84ef2686bc234a4c7e813a810637db5683d0 47413493427-1 failed",
+  "output": "prebuilt: noted failed for edba84e (run 47413493427-1)\n"
+}
