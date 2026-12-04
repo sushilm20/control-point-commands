@@ -1,0 +1,5 @@
+{
+  "id": "cs-prebuilt-fe86f1f-47279261143-1",
+  "cmd": "sudo /opt/control-scout/bin/update prebuilt fe86f1fb3333221ee4555cecbd32f7909a7f2072 47279261143-1 70c72cd835eaf13c84373a78b8879085bfb62730a17f4a1542618cc450d3829d",
+  "output": "prebuilt: noted 70c72cd835eaf13c84373a78b8879085bfb62730a17f4a1542618cc450d3829d for fe86f1f (run 47279261143-1)\n"
+}
