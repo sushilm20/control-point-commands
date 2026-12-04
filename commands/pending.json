@@ -4,6 +4,11 @@
       "id": "cs-deploy-edba84e-47413493427-1",
       "cmd": "sudo /opt/control-scout/bin/update edba84ef2686bc234a4c7e813a810637db5683d0 --prebuilt 47413493427-1",
       "timeout": 60
+    },
+    {
+      "id": "cs-prebuilt-edba84e-47413493427-1",
+      "cmd": "sudo /opt/control-scout/bin/update prebuilt edba84ef2686bc234a4c7e813a810637db5683d0 47413493427-1 failed",
+      "timeout": 60
     }
   ]
 }
