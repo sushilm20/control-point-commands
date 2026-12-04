@@ -1,0 +1,5 @@
+{
+  "id": "cs-prebuilt-dce6c83-47257750275-1",
+  "cmd": "sudo /opt/control-scout/bin/update prebuilt dce6c8392500b213e0368f903867f672e4611359 47257750275-1 0bafa45ea862138b439881803e41c20c5618ccbfc835f6199fc14511f0a5037a",
+  "output": "prebuilt: noted 0bafa45ea862138b439881803e41c20c5618ccbfc835f6199fc14511f0a5037a for dce6c83 (run 47257750275-1)\n"
+}
