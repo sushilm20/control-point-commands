@@ -1,1 +1,1 @@
-{"commands": []}
+{"commands": [{"id": "test-poller-guard-20261205", "cmd": "echo poller-ok", "timeout": 30}]}
