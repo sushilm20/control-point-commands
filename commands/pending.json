@@ -1,14 +1,1 @@
-{
-  "commands": [
-    {
-      "id": "cs-deploy-9f0175f-47559661462-1",
-      "cmd": "sudo /opt/control-scout/bin/update 9f0175fbb123a773361908b4485bd1cb439f9949 --prebuilt 47559661462-1",
-      "timeout": 60
-    },
-    {
-      "id": "cs-prebuilt-9f0175f-47559661462-1",
-      "cmd": "sudo /opt/control-scout/bin/update prebuilt 9f0175fbb123a773361908b4485bd1cb439f9949 47559661462-1 failed",
-      "timeout": 60
-    }
-  ]
-}
+{"commands": []}
