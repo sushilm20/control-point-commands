@@ -1,0 +1,5 @@
+{
+  "id": "cs-deploy-manual-7f1a0b4",
+  "cmd": "sudo /opt/control-scout/bin/update 7f1a0b4035f5045c53921109e3e4fba39da9cef9",
+  "output": "queued deploy of 7f1a0b4035f5045c53921109e3e4fba39da9cef9 (log: /var/log/control-scout-deploy.log)\n"
+}
