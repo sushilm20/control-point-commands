@@ -1,0 +1,5 @@
+{
+  "id": "cs-prebuilt-29133e8-47488031695-1",
+  "cmd": "sudo /opt/control-scout/bin/update prebuilt 29133e8cd75e34520be8d076ac665d54374f9b94 47488031695-1 failed",
+  "output": "prebuilt: noted failed for 29133e8 (run 47488031695-1)\n"
+}
