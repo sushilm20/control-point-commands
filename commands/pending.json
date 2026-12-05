@@ -4,6 +4,11 @@
       "id": "cs-deploy-fdea2a2-47482871227-1",
       "cmd": "sudo /opt/control-scout/bin/update fdea2a2c485010b12c00ca3497ae0ee605fdae22 --prebuilt 47482871227-1",
       "timeout": 60
+    },
+    {
+      "id": "cs-prebuilt-fdea2a2-47482871227-1",
+      "cmd": "sudo /opt/control-scout/bin/update prebuilt fdea2a2c485010b12c00ca3497ae0ee605fdae22 47482871227-1 failed",
+      "timeout": 60
     }
   ]
 }
