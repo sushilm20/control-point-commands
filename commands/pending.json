@@ -1,1 +1,1 @@
-{"commands": [{"id": "test-race2-a-20261205", "cmd": "sleep 15; echo A2-done", "timeout": 60}, {"id": "test-race2-b-20261205", "cmd": "echo B2-done", "timeout": 30}]}
+{"commands": []}
