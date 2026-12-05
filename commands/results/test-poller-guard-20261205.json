@@ -1,5 +1,0 @@
-{
-  "id": "test-poller-guard-20261205",
-  "cmd": "echo poller-ok",
-  "output": "poller-ok\n"
-}
