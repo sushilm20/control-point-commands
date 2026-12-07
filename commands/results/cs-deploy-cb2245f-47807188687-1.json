@@ -1,0 +1,5 @@
+{
+  "id": "cs-deploy-cb2245f-47807188687-1",
+  "cmd": "sudo /opt/control-scout/bin/update cb2245f74fec875f7350d6f401a4783d97258e2f ",
+  "output": "queued deploy of cb2245f74fec875f7350d6f401a4783d97258e2f (log: /var/log/control-scout-deploy.log)\n"
+}
