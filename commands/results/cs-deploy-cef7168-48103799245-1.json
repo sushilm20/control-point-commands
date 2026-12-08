@@ -1,0 +1,5 @@
+{
+  "id": "cs-deploy-cef7168-48103799245-1",
+  "cmd": "sudo /opt/control-scout/bin/update cef716819329a16bdddb32a8056bb5fbb1f8e147 ",
+  "output": "queued deploy of cef716819329a16bdddb32a8056bb5fbb1f8e147 (log: /var/log/control-scout-deploy.log)\n"
+}
