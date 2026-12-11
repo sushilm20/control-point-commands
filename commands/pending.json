@@ -1,9 +1,1 @@
-{
-  "commands": [
-    {
-      "id": "cs-deploy-376388a-48886579642-1",
-      "cmd": "sudo /opt/control-scout/bin/update 376388aec2a8a2f05fc356c657cb409f1843e02e ",
-      "timeout": 60
-    }
-  ]
-}
+{"commands": []}
