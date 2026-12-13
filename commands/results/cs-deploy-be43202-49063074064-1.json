@@ -1,0 +1,5 @@
+{
+  "id": "cs-deploy-be43202-49063074064-1",
+  "cmd": "sudo /opt/control-scout/bin/update be432023211b6836d441b28e12fea171e570460e ",
+  "output": "queued deploy of be432023211b6836d441b28e12fea171e570460e (log: /var/log/control-scout-deploy.log)\n"
+}
