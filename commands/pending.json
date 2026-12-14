@@ -1,1 +1,9 @@
-{"commands": []}
+{
+  "commands": [
+    {
+      "id": "cs-deploy-fee8804-49325582892-1",
+      "cmd": "sudo /opt/control-scout/bin/update fee8804f3165de514d53d8b320d9d1a39f4d2bb9 ",
+      "timeout": 60
+    }
+  ]
+}
