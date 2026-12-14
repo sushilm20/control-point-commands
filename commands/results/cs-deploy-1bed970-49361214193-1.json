@@ -1,0 +1,5 @@
+{
+  "id": "cs-deploy-1bed970-49361214193-1",
+  "cmd": "sudo /opt/control-scout/bin/update 1bed97025e549a6881a9950d48ca2668cea35eaa ",
+  "output": "queued deploy of 1bed97025e549a6881a9950d48ca2668cea35eaa (log: /var/log/control-scout-deploy.log)\n"
+}
