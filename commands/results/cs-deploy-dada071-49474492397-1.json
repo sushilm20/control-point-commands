@@ -1,0 +1,5 @@
+{
+  "id": "cs-deploy-dada071-49474492397-1",
+  "cmd": "sudo /opt/control-scout/bin/update dada071ea4181046f94514a21fd2dbab913778a1 ",
+  "output": "queued deploy of dada071ea4181046f94514a21fd2dbab913778a1 (log: /var/log/control-scout-deploy.log)\n"
+}
