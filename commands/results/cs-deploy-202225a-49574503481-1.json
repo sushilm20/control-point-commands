@@ -1,0 +1,5 @@
+{
+  "id": "cs-deploy-202225a-49574503481-1",
+  "cmd": "sudo /opt/control-scout/bin/update 202225aea5859da8dd0d5cf5e7d1ffa40afd37f8 ",
+  "output": "queued deploy of 202225aea5859da8dd0d5cf5e7d1ffa40afd37f8 (log: /var/log/control-scout-deploy.log)\n"
+}
