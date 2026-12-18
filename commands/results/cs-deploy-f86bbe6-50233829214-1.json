@@ -1,0 +1,5 @@
+{
+  "id": "cs-deploy-f86bbe6-50233829214-1",
+  "cmd": "sudo /opt/control-scout/bin/update f86bbe6c0fffdf4436f5cb922914c55824ede81a ",
+  "output": "queued deploy of f86bbe6c0fffdf4436f5cb922914c55824ede81a (log: /var/log/control-scout-deploy.log)\n"
+}
