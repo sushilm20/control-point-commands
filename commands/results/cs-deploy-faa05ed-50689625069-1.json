@@ -1,0 +1,5 @@
+{
+  "id": "cs-deploy-faa05ed-50689625069-1",
+  "cmd": "sudo /opt/control-scout/bin/update faa05ed22b37255de7b11c58fa4891dd072b104f ",
+  "output": "queued deploy of faa05ed22b37255de7b11c58fa4891dd072b104f (log: /var/log/control-scout-deploy.log)\n"
+}
