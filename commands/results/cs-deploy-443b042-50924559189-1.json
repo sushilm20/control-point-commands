@@ -1,0 +1,5 @@
+{
+  "id": "cs-deploy-443b042-50924559189-1",
+  "cmd": "sudo /opt/control-scout/bin/update 443b042aa04be184f8e5a73ca98549e35784a9a6 ",
+  "output": "queued deploy of 443b042aa04be184f8e5a73ca98549e35784a9a6 (log: /var/log/control-scout-deploy.log)\n"
+}
