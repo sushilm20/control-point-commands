@@ -1,0 +1,5 @@
+{
+  "id": "cs-deploy-d300b40-51190252966-1",
+  "cmd": "sudo /opt/control-scout/bin/update d300b40e21912e2f74b87ab32709a9ec0f9f62a0 ",
+  "output": "queued deploy of d300b40e21912e2f74b87ab32709a9ec0f9f62a0 (log: /var/log/control-scout-deploy.log)\n"
+}
