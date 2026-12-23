@@ -1,0 +1,5 @@
+{
+  "id": "cs-deploy-f822540-51235850285-1",
+  "cmd": "sudo /opt/control-scout/bin/update f822540f7589662343cedd2f947411faa48a5e82 ",
+  "output": "queued deploy of f822540f7589662343cedd2f947411faa48a5e82 (log: /var/log/control-scout-deploy.log)\n"
+}
