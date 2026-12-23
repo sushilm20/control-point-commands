@@ -1,1 +1,9 @@
-{"commands": []}
+{
+  "commands": [
+    {
+      "id": "cs-deploy-fa2db8d-51429936526-1",
+      "cmd": "sudo /opt/control-scout/bin/update fa2db8d68919486ed3711da791b54649a9401841 ",
+      "timeout": 60
+    }
+  ]
+}
