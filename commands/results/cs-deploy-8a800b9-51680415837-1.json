@@ -1,0 +1,5 @@
+{
+  "id": "cs-deploy-8a800b9-51680415837-1",
+  "cmd": "sudo /opt/control-scout/bin/update 8a800b965584128adcd1255131102cfeca72d294 ",
+  "output": "queued deploy of 8a800b965584128adcd1255131102cfeca72d294 (log: /var/log/control-scout-deploy.log)\n"
+}
