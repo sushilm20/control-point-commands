@@ -1,0 +1,5 @@
+{
+  "id": "cs-deploy-bed9548-51525502252-1",
+  "cmd": "sudo /opt/control-scout/bin/update bed95482b86daeb95b03e94048c9f2fbdeaf1ec3 ",
+  "output": "queued deploy of bed95482b86daeb95b03e94048c9f2fbdeaf1ec3 (log: /var/log/control-scout-deploy.log)\n"
+}
