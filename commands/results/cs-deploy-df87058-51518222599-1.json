@@ -1,0 +1,5 @@
+{
+  "id": "cs-deploy-df87058-51518222599-1",
+  "cmd": "sudo /opt/control-scout/bin/update df87058fa651730cfcb009355d1e017f2a8f8c50 ",
+  "output": "queued deploy of df87058fa651730cfcb009355d1e017f2a8f8c50 (log: /var/log/control-scout-deploy.log)\n"
+}
