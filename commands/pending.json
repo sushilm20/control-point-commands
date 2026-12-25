@@ -1,9 +1,1 @@
-{
-  "commands": [
-    {
-      "id": "cs-deploy-f86a617-51816338328-1",
-      "cmd": "sudo /opt/control-scout/bin/update f86a617e037da54e88cd03f34b5538165c951fd4 ",
-      "timeout": 60
-    }
-  ]
-}
+{"commands": []}
